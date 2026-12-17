@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alpha Rice Kénitra</title>
+<!-- À personnaliser : aperçu du lien dans WhatsApp / réseaux -->
+<meta name="description" content="Alpha Rice Kénitra : vente de riz au détail et en gros, livraison à Kénitra et autres villes. Commande sur WhatsApp.">
+<meta property="og:title" content="Alpha Rice Kénitra">
+<meta property="og:description" content="Riz au détail et en gros : cassé parfumé 14 DH/kg, cassé normal 12 DH/kg, long blanc 14 DH/kg, long jaune premium 15 DH/kg.">
+<meta property="og:image" content="assets/images/cover.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1c6b35">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Alpha Rice Kénitra">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i></div>
+
+<div class="bar" id="bar" hidden><span id="barText"></span><button id="barClose" aria-label="Fermer">×</button></div>
+
+<nav class="nav" id="nav">
+  <a class="brand" href="#top"><span id="navLogo"></span><b id="navName"></b></a>
+  <div class="nav-r">
+    <div id="langBox" class="langs"></div>
+    <a class="btn sm" id="navCta" target="_blank" rel="noopener"></a>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero wrap reveal">
+    <img class="hero-img" id="heroImg" alt="" hidden>
+    <span class="pill" id="heroPill"></span>
+    <h1 id="name"></h1>
+    <p class="lead" id="tagline"></p>
+    <div class="hero-cta">
+      <a class="btn" id="mainCta" target="_blank" rel="noopener"></a>
+      <a class="btn ghost" id="seeCta" href="#catalogue"></a>
+    </div>
+    <div class="hero-cta app-cta">
+      <a class="btn ghost sm" id="callBtn" hidden></a>
+      <button class="btn ghost sm" id="installBtn" type="button" hidden></button>
+      <button class="btn ghost sm" id="notifBtn" type="button" hidden></button>
+    </div>
+    <ul class="trust" id="trust"></ul>
+  </header>
+
+  <section class="wrap reveal" id="s-news" hidden><h2 id="t-news"></h2><div class="grid news" id="news"></div></section>
+  <section class="wrap reveal" id="catalogue" hidden><h2 id="t-products"></h2>
+    <input id="search" type="search" class="search" autocomplete="off">
+    <div class="filters" id="filters"></div><div class="grid" id="products"></div><p class="empty" id="empty" hidden></p></section>
+  <section class="wrap reveal" id="s-info" hidden><h2 id="t-info"></h2><div class="grid info" id="info"></div></section>
+  <section class="wrap reveal" id="s-services" hidden><h2 id="t-services"></h2><div class="grid" id="services"></div></section>
+  <section class="wrap reveal" id="s-book" hidden><h2 id="t-book"></h2><div class="book" id="book"></div></section>
+  <section class="wrap reveal" id="s-gallery" hidden><h2 id="t-gallery"></h2><div class="gal" id="gallery"></div></section>
+  <section class="wrap reveal" id="s-about" hidden><h2 id="t-about"></h2><p class="about" id="about"></p></section>
+</main>
+
+<footer class="wrap foot"><span id="foot"></span><span id="social" class="social"></span><span class="made" id="made"></span></footer>
+<a class="btn fab" id="floatCta" target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+
+<div class="lightbox" id="lb" hidden><img alt=""></div>
+<div class="sheet" id="hint" hidden><div class="sheet-in"><p id="hintText"></p><button class="btn sm" id="hintOk" type="button">OK</button></div></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/sheets.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>
